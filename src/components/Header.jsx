@@ -12,13 +12,6 @@ function Header() {
         <a href="introduction.html">Introduction</a> |{' '}
         <a href="contract.html">Contract</a> |{' '}
         <a href="about.html">About</a> |{' '}
-        <a href={`${LIVE}survey.html`}>Survey</a> |{' '}
-        <a href={`${LIVE}cards.html`}>Cards</a> |{' '}
-        <a href={`${LIVE}inventory.html`}>Inventory</a> |{' '}
-        <a href={`${LIVE}documentation.html`}>Documentation</a> |{' '}
-        <a href={`${LIVE}product.html`}>Product</a> |{' '}
-        <a href={`${LIVE}website_evaluations.html`}>Evaluations</a> |{' '}
-        <a href={`${LIVE}pictures.html`}>Pictures</a>
       </nav>
       <div className="logo-container">
         <figure className="logo-figure">
@@ -26,10 +19,7 @@ function Header() {
         </figure>
       </div>
       <nav>
-        <a href={`${LIVE}hobby/index.html`}>Hobby Site (Midterm)</a> |{' '}
-        <a href={`${LIVE}introduction_form.html`}>Introduction Form</a> |{' '}
-        <a href={`${LIVE}honorablehummingbird/index.html`}>Mascot Site (Final)</a> |{' '}
-        <a href="index.html">React3</a>
+        <a href={`${LIVE}index.html`}>Home</a> |{' '}
       </nav>
     </header>
   )
