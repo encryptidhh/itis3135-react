@@ -11,7 +11,7 @@ function Header() {
         <a href="index.html">Home</a> |{' '}
         <a href="introduction.html">Introduction</a> |{' '}
         <a href="contract.html">Contract</a> |{' '}
-        <a href="about.html">About</a> |{' '}
+        <a href="about.html">About</a>{' '}
       </nav>
       <div className="logo-container">
         <figure className="logo-figure">
@@ -19,7 +19,7 @@ function Header() {
         </figure>
       </div>
       <nav>
-        <a href={`${LIVE}index.html`}>Home</a> |{' '}
+        <a href={`${LIVE}index.html`}>Home</a>{' '}
       </nav>
     </header>
   )
