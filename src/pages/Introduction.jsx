@@ -9,7 +9,7 @@ function Introduction() {
         <img className="figure" src="images/red-hand-mirror-selfie-1.png" width="300" height="400" alt="hanniel stands in front of a mirror, taking a selfie" />
         <figcaption>Me outisde my bathroom</figcaption>
       </figure>
-      <p>Hi, my name is Hanniel Holness.
+      <p>Hi, my name is <a href="contract.html">Hanniel Holness</a>.
         I’m 21 years old, and a senior at UNCC, majoring in computer science.
         I’m a transfer student, having earned an Associate’s Degree before coming to Charlotte.
         I specialize in cybersecurity, so I’m aiming for an industry job that focuses on that after graduation.
@@ -28,7 +28,7 @@ function Introduction() {
         <li><strong>Courses I&apos;m taking &amp; Why: </strong>
           <ol>
             <li><strong>ITSC 3155 - (Software Engineering):</strong> Required course.</li>
-            <li><strong>ITIS 3135 - (Front End Web App Development):</strong> Required course, needed for my cybersecurity major.</li>
+            <li><strong><a href="contract.html">ITIS 3135 - (Front End Web App Development):</a></strong> Required course, needed for my cybersecurity major.</li>
             <li><strong>ITIS 6214 - (Usable Securtiy And Privacy):</strong> Graduate course, needed for cybersecurity</li>
             <li><strong>ITSC 3160 - (Database Design &amp; Implem):</strong> Required course - teaches SQL.</li>
           </ol>
