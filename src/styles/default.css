@@ -1,0 +1,134 @@
+/* Styles carried over from itis3135/styles/default.css — only the rules used by
+   the Home, Introduction, Contract and About pages (tables, cards, pictures and
+   the intro form were left behind). */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+  /* One shared side padding so h1, nav, main and footer text all line up.
+     It shrinks smoothly from 20px (desktop) to 12px (small phones). */
+  --pad: clamp(12px, 4vw, 20px);
+}
+
+* { box-sizing: border-box; }   /* makes padding+border behave predictably */
+
+body {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ---------- Header: h1 + nav (components/Header.jsx) ---------- */
+
+/* The h1 spans the full width so its blue band meets the header's blue band,
+   but its text is padded to sit in the same 700px column as everything else. */
+h1 {
+  margin: 0;
+  padding-top: 20px;
+  padding-bottom: 0;
+  padding-left: max(var(--pad), calc((100% - 700px) / 2 + var(--pad)));
+  padding-right: max(var(--pad), calc((100% - 700px) / 2 + var(--pad)));
+  color: #F5F5F5; /* I like this white*/
+  background-color: #3C4E68;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.4rem, 5vw, 2rem);   /* shrinks smoothly with the screen */
+  overflow-wrap: break-word;
+}
+
+h6 {
+  color: #3C4E68;
+  font-size: clamp(16px, 2.6vw, 17px);
+}
+
+blockquote {
+  margin: 20px 0;
+  padding: 15px 20px;
+  background-color: #f4f0eb;
+  border-left: 5px solid #3C4E68;
+  font-style: italic;
+}
+
+blockquote p {
+  margin: 0;
+  margin-top: 8px;
+  font-style: normal; /* Keeps the citation author unitalicized */
+}
+
+header {
+  color: #b1bfb4;
+  background-color: #3C4E68;
+}
+
+header nav {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 12px var(--pad) 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Padding lives on the container, never on the <img> (which has width/height). */
+.logo-container {
+  display: flex;
+  justify-content: center;   /* centers the logo horizontally in the header */
+  padding: 12px var(--pad) 20px;
+}
+
+.logo-figure {
+  margin: 0;
+  display: inline-block;
+}
+
+.content-block {
+  max-width: 700px;
+  margin: 20px auto 40px auto; /* Ensures clean spacing relative to the footer */
+  padding: var(--pad);
+  font-family: 'Inter', 'Courier New', sans-serif;
+}
+
+.content-block p {
+  font-size: clamp(14px, 2.5vw, 16px);
+}
+
+.figure {
+  display: block;
+  max-width: 100%;   /* never overflow its container */
+  height: auto;      /* keeps the photo's proportions when it shrinks */
+}
+
+.div-line {
+  border: 0;
+  border-top: 1px solid #3C4E68;   /* replaces the default grey line with the header blue */
+}
+
+footer {
+  max-width: 700px;
+  margin: 0 auto 20px;
+  padding: 0 var(--pad) 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  overflow-wrap: anywhere;   /* long links wrap instead of overflowing */
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+/* ---------- Links ---------- */
+
+a:active, a:link, a:visited {
+  color: #a65e47;
+}
+
+a:focus-visible {
+  outline: 2px solid #3C4E68;
+  outline-offset: 2px;
+}
+
+nav { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+
+nav a { padding: 4px 2px; }   /* bigger tap targets on phones */
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 600px) {
+  header nav { gap: 8px; padding-bottom: 16px; }
+}

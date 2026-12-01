@@ -1,0 +1,18 @@
+// Shared footer (was itis3135/components/footer.html).
+function Footer() {
+  return (
+    <footer>
+      <a href="https://webpages.charlotte.edu/hholnes1/" target="_blank">CLT Web</a> |{' '}
+      <a href="https://encryptidhh.github.io/" target="_blank">GitHub.io</a> |{' '}
+      <a href="https://github.com/encryptidhh/encryptidhh.github.io" target="_blank">GitHub</a> |{' '}
+      <a href="https://www.freecodecamp.org/codinges" target="_blank">freeCodeCamp</a> |{' '}
+      <a href="https://www.codecademy.com/profiles/hannielHolness5213116756" target="_blank">Codecademy</a> |{' '}
+      <a href="https://www.linkedin.com/in/hanniel-holness/" target="_blank">LinkedIn</a>
+      <p>Site designed by <a href="https://encryptidhh.github.io/itis3135/hannieldesigns.com/" target="_blank">Hanniel Designs Co.</a></p>
+      <p>Certified in <a href="https://www.freecodecamp.org/certification/codinges/responsive-web-design" target="_blank">responsive web design</a> from freeCodeCamp.</p>
+      <p><em>Getting better, one day at a time.</em></p>
+    </footer>
+  )
+}
+
+export default Footer
