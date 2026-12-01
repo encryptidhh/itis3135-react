@@ -15,6 +15,7 @@ function About() {
         <li>SFTP via Filezilla</li>
         <li>Git via GitHub Desktop and GitHub.com</li>
         <li>Various Browser tools</li>
+        <li>The llama Vicundator</li>
         <li>The Accumulus Validator</li>
       </ul>
       <p>The sites students will build, and which this page links to, should include:</p>
