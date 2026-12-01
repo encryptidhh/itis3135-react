@@ -1,7 +1,7 @@
 // Shared header (was itis3135/components/header.html).
 // The four pages rebuilt here link locally; the rest still point to the live itis3135 site.
 // JSX drops whitespace at the end of a line, so each divider is followed by {' '} to keep "a | b" spaced.
-const LIVE = 'https://encryptidhh.github.io/itis3135/'
+const LIVE = 'https://webpages.charlotte.edu/hholnes1/itis3135/'
 
 function Header() {
   return (
@@ -19,7 +19,7 @@ function Header() {
         </figure>
       </div>
       <nav>
-        <a href={`${LIVE}index.html`}>Home</a>{' '}
+        <a href={`${LIVE}`}>ITIS3135</a>{' '}
       </nav>
     </header>
   )
